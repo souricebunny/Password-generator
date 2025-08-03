@@ -1,0 +1,69 @@
+body {
+  font-family: "Bungee", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background:#ff9099;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+
+#main-div{
+    width: 400px;
+    border-bottom: 1px solid 	#89c9b8
+    ;
+     margin: 115px auto 0px auto;
+     padding-bottom: 35px;
+    
+}    
+
+h1{
+    color: white;
+    font-size: 40px;
+    
+    line-height: 40px;
+    margin: 0px;
+}
+
+#random-password-span {
+    color: #2F3E53;
+    display: block;}
+    
+    h2 {
+    color: blanchedalmond;
+    margin: 10px 0px 50px;
+    }
+    
+    #gen-pass{
+      
+  background-color: #d291bc;
+  color: #fef9f9 ; 
+  font-weight: 600;
+  font-size: 16px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#password-field{
+  
+  width: 446px;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between; 
+  
+}
+
+.password{
+  color: azure;
+  background-color: #273549;
+  width: 180px;
+  height: 20px;
+  border-radius: 6px;
+  padding: 8px 15px;
+  border: none;
+  text-align: center;
+}
